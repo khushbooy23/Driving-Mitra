@@ -1,0 +1,130 @@
+.pub-header {
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  background: rgba(255, 255, 255, 0.95);
+  backdrop-filter: blur(12px);
+  border-bottom: 1px solid var(--gray-100);
+  box-shadow: var(--shadow-sm);
+}
+
+.pub-header-inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  height: 72px;
+}
+
+.pub-logo {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.pub-logo-icon {
+  font-size: 2rem;
+  line-height: 1;
+  animation: float 3s ease-in-out infinite;
+}
+
+.pub-logo-text {
+  display: flex;
+  flex-direction: column;
+}
+
+.pub-logo-name {
+  font-family: var(--font-primary);
+  font-size: 1.4rem;
+  font-weight: 800;
+  background: var(--gradient-primary);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+.pub-logo-tag {
+  font-size: 0.7rem;
+  color: var(--gray-400);
+  font-weight: 500;
+  letter-spacing: 0.5px;
+}
+
+.pub-nav {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.pub-nav-link {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  padding: 8px 16px;
+  font-size: 0.9rem;
+  font-weight: 500;
+  color: var(--gray-600);
+  border-radius: var(--radius-md);
+  transition: var(--transition-base);
+}
+
+.pub-nav-link:hover {
+  color: var(--primary);
+  background: var(--primary-50);
+}
+
+.pub-nav-link.active {
+  color: var(--primary);
+  background: var(--primary-100);
+  font-weight: 600;
+}
+
+.nav-icon {
+  font-size: 1.1rem;
+}
+
+.pub-nav-login {
+  margin-left: 12px;
+}
+
+.pub-menu-btn {
+  display: none;
+  font-size: 1.5rem;
+  background: none;
+  color: var(--gray-700);
+  padding: 8px;
+}
+
+@media (max-width: 768px) {
+  .pub-menu-btn {
+    display: block;
+  }
+
+  .pub-nav {
+    display: none;
+    position: absolute;
+    top: 72px;
+    left: 0;
+    right: 0;
+    background: var(--white);
+    flex-direction: column;
+    padding: 16px 24px;
+    box-shadow: var(--shadow-lg);
+    border-bottom: 2px solid var(--primary-100);
+    animation: slideDown 0.3s ease;
+  }
+
+  .pub-nav.open {
+    display: flex;
+  }
+
+  .pub-nav-link {
+    width: 100%;
+    padding: 12px 16px;
+  }
+
+  .pub-nav-login {
+    margin-left: 0;
+    margin-top: 8px;
+    justify-content: center;
+  }
+}
